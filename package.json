@@ -1,0 +1,36 @@
+{
+  "name": "dvaic-hospital-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DvAIc smart hospital platform for ACTREC NSE Hospital: patient tracking, navigation, Tele-ICU and smart pharmacy",
+  "scripts": {
+    "dev": "node server/index.ts",
+    "build": "vite build",
+    "start": "node server/index.ts --production",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/flow.test.ts tests/map.test.ts tests/demo.test.ts",
+    "reset-demo": "node server/reset.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
+    "@fontsource/atkinson-hyperlegible-mono": "^6.0.0",
+    "express": "^5.3.0",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
